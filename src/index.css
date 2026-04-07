@@ -1,0 +1,117 @@
+:root {
+  --bg-app: #09090b;
+  --bg-card: #18181b;
+  --bg-input: #27272a;
+  --text-primary: #ffffff;
+  --text-secondary: #a1a1aa;
+  --border-color: #27272a;
+  --btn-primary-bg: #ffffff;
+  --btn-primary-text: #000000;
+  --btn-secondary-bg: #27272a;
+  --btn-secondary-text: #ffffff;
+  --accent-color: #2563eb;
+
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: dark;
+  color: var(--text-primary);
+  background-color: var(--bg-app);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+[data-theme='light'] {
+  --bg-app: #f4f4f5;
+  --bg-card: #ffffff;
+  --bg-input: #e4e4e7;
+  --text-primary: #18181b;
+  --text-secondary: #71717a;
+  --border-color: #e4e4e7;
+  --btn-primary-bg: #18181b;
+  --btn-primary-text: #ffffff;
+  --btn-secondary-bg: #f4f4f5;
+  --btn-secondary-text: #18181b;
+  color-scheme: light;
+}
+
+/* Global Transition for Theme Switching */
+body,
+.dashboard-layout,
+.sidebar,
+.topbar,
+.card,
+.note-card,
+input,
+button,
+.week-item,
+.progress-card,
+.ai-assistant-container,
+.study-plan-container,
+.syllabus-card,
+.auth-container,
+.auth-card {
+  transition: background-color 0.5s ease, color 0.5s ease, border-color 0.5s ease, fill 0.5s ease, stroke 0.5s ease;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  place-items: center;
+  /* Centering might be specific to Login/Signup, but Dashboard should fill */
+  min-width: 320px;
+  min-height: 100vh;
+  width: 100vw;
+  background-color: var(--bg-app);
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* Utilities */
+.text-center {
+  text-align: center;
+}
+
+.flex {
+  display: flex;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.flex-col {
+  flex-direction: column;
+}
+
+.w-full {
+  width: 100%;
+}
+
+.h-full {
+  height: 100%;
+}
+
+.select-none {
+  user-select: none;
+}

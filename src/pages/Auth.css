@@ -1,0 +1,228 @@
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    width: 100%;
+    position: relative;
+    background-color: var(--bg-app);
+}
+
+.auth-header-icon {
+    position: absolute;
+    top: 24px;
+    right: 24px;
+}
+
+.auth-back-button {
+    position: absolute;
+    top: 24px;
+    left: 24px;
+    color: var(--text-secondary);
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.auth-back-button:hover {
+    color: var(--text-primary);
+    background-color: var(--bg-hover);
+    transform: translateX(-4px);
+}
+
+
+.top-right-icon {
+    color: var(--text-secondary);
+    /* Usually styled as a theme toggle */
+    cursor: pointer;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 400px;
+    padding: 40px;
+    /* Adjust padding to match look */
+    /* The screenshots show a very subtle card background, almost blending but slightly lighter than black */
+    background-color: var(--bg-card);
+    /* Should define this slightly lighter than bg-app */
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.auth-title-section {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.app-logo {
+    font-size: 24px;
+    font-weight: 600;
+    margin: 0 0 8px 0;
+    color: var(--text-primary);
+}
+
+.auth-subtitle {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+.auth-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.forgot-password {
+    text-align: right;
+    margin-bottom: 24px;
+    font-size: 12px;
+}
+
+.link-text {
+    color: var(--text-secondary);
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.link-text:hover {
+    text-decoration: underline;
+    color: var(--text-primary);
+}
+
+.divider {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 24px 0;
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+.divider::before,
+.divider::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.divider span {
+    padding: 0 10px;
+}
+
+.auth-footer {
+    margin-top: 24px;
+    font-size: 12px;
+}
+
+.text-secondary {
+    color: var(--text-secondary);
+}
+
+.mt-4 {
+    margin-top: 16px;
+}
+
+.auth-error-message {
+    width: 100%;
+    padding: 12px;
+    background-color: rgba(239, 68, 68, 0.1);
+    border: 1px solid rgba(239, 68, 68, 0.2);
+    color: #ef4444;
+    border-radius: 8px;
+    font-size: 13px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.password-strength-container {
+    margin: 16px 0 24px 0;
+}
+
+.strength-bar-bg {
+    width: 100%;
+    height: 4px;
+    background-color: var(--border-color);
+    border-radius: 2px;
+    overflow: hidden;
+    margin-bottom: 8px;
+}
+
+.strength-bar-fill {
+    height: 100%;
+    transition: all 0.3s ease;
+}
+
+.strength-text {
+    font-size: 11px;
+    color: var(--text-secondary);
+    margin: 0 0 12px 0;
+}
+
+.validation-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+.validation-list li {
+    font-size: 10px;
+    color: var(--text-secondary);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    opacity: 0.6;
+}
+
+.validation-list li.valid {
+    color: #22c55e;
+    opacity: 1;
+}
+
+.google-btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color) !important;
+    transition: background-color 0.2s;
+}
+
+.google-btn:hover {
+    background-color: var(--bg-hover) !important;
+}
+
+/* User Profile Modal Footer */
+.profile-modal-footer {
+    border-top: 1px solid var(--border-color);
+    margin-top: 32px;
+    padding-top: 24px;
+}
+
+.logout-action-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #ef4444;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.logout-action-btn:hover {
+    opacity: 0.9;
+}

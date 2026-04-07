@@ -1,0 +1,303 @@
+/* Layout Grid */
+.dashboard-layout {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    background-color: var(--bg-app);
+}
+
+/* Sidebar */
+.sidebar {
+    width: 240px;
+    background-color: var(--bg-card);
+    /* Sidebar background */
+    /* Slightly different from bg-app if needed, or same */
+    border-right: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+    padding: 16px;
+    flex-shrink: 0;
+}
+
+.sidebar-header {
+    margin-bottom: 24px;
+    padding-left: 12px;
+}
+
+.app-logo-small {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin: 0;
+}
+
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    color: var(--text-secondary);
+    transition: all 0.2s;
+}
+
+.nav-item:hover {
+    background-color: var(--bg-input);
+    /* Slightly darker/lighter depending on theme */
+    color: var(--text-primary);
+}
+
+.nav-item.active {
+    background-color: var(--bg-input);
+    color: var(--text-primary);
+}
+
+.nav-icon {
+    opacity: 0.8;
+}
+
+.nav-label {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.sidebar-footer {
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.upgrade-sidebar-btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    background: linear-gradient(135deg, rgba(167, 139, 250, 0.1), rgba(129, 140, 248, 0.1));
+    border: 1px solid rgba(167, 139, 250, 0.2);
+    border-radius: 10px;
+    color: #a78bfa;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.upgrade-sidebar-btn:hover {
+    background: linear-gradient(135deg, rgba(167, 139, 250, 0.2), rgba(129, 140, 248, 0.2));
+    transform: translateY(-1px);
+}
+
+.pro-badge-sidebar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    color: #f59e0b;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.text-yellow {
+    color: #f59e0b;
+}
+
+/* Topbar */
+.main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    animation: slideInFade 0.4s ease-out;
+}
+
+.topbar {
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 32px;
+}
+
+.search-container {
+    display: flex;
+    align-items: center;
+    background-color: var(--bg-input);
+    /* Or even lighter/darker */
+    border-radius: 20px;
+    /* Rounded pill shape */
+    padding: 8px 16px;
+    width: 400px;
+    gap: 10px;
+}
+
+.search-icon {
+    color: var(--text-secondary);
+}
+
+.search-input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: var(--text-primary);
+    font-size: 14px;
+    width: 100%;
+}
+
+.search-input::placeholder {
+    color: var(--text-secondary);
+}
+
+.topbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.icon-btn {
+    background: transparent;
+    border: none;
+    color: var(--text-secondary);
+    padding: 8px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: color 0.2s;
+}
+
+.icon-btn:hover {
+    color: var(--text-primary);
+    background-color: var(--bg-input);
+}
+
+.user-profile-btn {
+    /* potentially special styling */
+    border: 1px solid var(--border-color);
+    /* Add border to make it look like a profile circle placeholder if needed, or just keep empty but valid */
+}
+
+/* Page Transition Animation */
+@keyframes slideInFade {
+    0% {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.page-transition-wrapper {
+    flex: 1;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    animation: slideInFade 0.4s ease-out;
+}
+
+/* Mobile Responsiveness additions */
+.mobile-menu-btn {
+    display: none;
+}
+
+.mobile-only-logo {
+    display: none;
+}
+
+.mobile-dropdown-menu {
+    position: absolute;
+    top: 64px;
+    right: 16px;
+    width: 280px;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    padding: 12px;
+    z-index: 1000;
+}
+
+.mobile-nav-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: var(--text-secondary);
+    transition: background-color 0.2s;
+}
+
+.mobile-nav-item:hover,
+.mobile-nav-item.active {
+    background-color: var(--bg-input);
+    color: var(--text-primary);
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        display: none;
+    }
+
+    .topbar {
+        padding: 0 16px;
+        position: relative;
+    }
+
+    .mobile-menu-btn {
+        display: flex;
+    }
+
+    .desktop-only {
+        display: none !important;
+    }
+
+    .mobile-only-logo {
+        display: block;
+    }
+
+    .search-container {
+        width: 100%;
+        margin: 0 12px;
+    }
+
+    .content-container {
+        padding: 16px;
+    }
+
+    .content-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+    .notes-grid, .grid-container {
+        grid-template-columns: 1fr;
+    }
+
+    .header-actions {
+        width: 100%;
+    }
+
+    .new-note-btn, .header-actions button {
+        width: 100%;
+        justify-content: center;
+    }
+}
